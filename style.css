@@ -1,0 +1,16 @@
+:root{--red:#ff3b30;--cyan:#22e6dc;--ember:#ff8a1f;--ink:#05070b;--panel:#0c1016;--text:#eef3f6;--dim:#8fa2ad;--line:#1f2b33}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+background:radial-gradient(900px 420px at 50% 110%,#ff5a1a33,transparent 70%),radial-gradient(520px 380px at -10% 30%,#0fb5ad1f,transparent 70%),
+repeating-linear-gradient(90deg,transparent 0 46px,#ff3b300a 46px 47px,transparent 47px 93px,#22e6dc08 93px 94px),var(--ink);background-attachment:fixed;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+h1{font-family:Bahnschrift,"Roboto Condensed","Arial Narrow",sans-serif;letter-spacing:.04em;font-size:2.4rem;margin:0 0 4px;
+background:linear-gradient(90deg,var(--red),var(--ember),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-family:Bahnschrift,"Roboto Condensed",sans-serif;color:var(--cyan);font-size:1.25rem;margin:28px 0 6px;letter-spacing:.03em}
+.tag{color:var(--dim);margin:0 0 28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:16px 0;box-shadow:0 0 0 1px #ff3b3010,0 10px 30px #0008}
+a{color:var(--ember)}
+ul{padding-left:20px}
+nav{display:flex;gap:18px;margin-bottom:30px;font-size:.95rem}
+nav a{color:var(--dim);text-decoration:none}nav a:hover{color:var(--cyan)}
+footer{color:var(--dim);font-size:.85rem;margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
